@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Latihan 17</title>
+    </head>
+
+    <body>
+
+        <script>
+
+            // Terdapat inputan data berupa total harga barang, jikalau harga barang lebih dari sama dengan 200rb maka akan 
+            // mendapat diskon berupa 7.5% dari harga barang. Tampilkan hasil dari diskon dan total barang yang harus dibayar! 
+        
+            let totalHarga = Number(prompt("Masukkan total harga    : "));
+            let diskon = 0;
+            let totalBayar = totalHarga;
+
+                if (totalHarga >= 200.000){
+                    diskon = totalHarga * 7.5 / 100;
+                    totalBayar = totalHarga - diskon;
+                }
+
+            console.log("Diskon         : ", diskon);
+            console.log("Total  Bayar   : ", totalBayar);
+            
+        </script>
+    </body>
+</html>

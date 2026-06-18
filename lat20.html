@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Latihan 20</title>
+    </head>
+
+    <body>
+
+        <script>
+
+            //Terdapat inputan suatu huruf dari A-Z, tentukan apakah huruf yang diinput tersebut termasuk vokal  atau konsonan atau bukan berupa huruf 
+        
+            let huruf = prompt("Masukkan huruf  : ");
+
+                if (
+                    huruf == "A" || huruf == "I" || huruf== "U" || huruf == "E" || huruf == "O" ||
+                    huruf == "a" || huruf == "i" || huruf == "u" || huruf == "e" || huruf == "o"
+                ){
+                    console.log("Huruf Vokal");
+                } else if (
+                    (huruf >= "A" && huruf >= "Z")||
+                    (huruf >= "a" && huruf >= "z")
+                ){
+                    console.log("Huruf konsonan")
+                } else {
+                    console.log("Bukan huruf")
+                }
+
+        
+        </script>
+    </body>
+</html>
